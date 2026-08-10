@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imdb Spiderman</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/b1cd8e1a76.js" crossorigin="anonymous"></script>
+</head>
+<body id="movies__body">
+    <section>
+        <nav>
+            <div class="nav__container">
+                <i class="fa-brands fa-imdb" ></i>
+                <ul class="nav__links">
+                   <li>
+                    <a href="#" class="nav__link">Home</a>
+                   </li> 
+                   <li>
+                    <a href="#" class="nav__link">Find your movie</a>
+                   </li> 
+                   <li>
+                    <a href="#" class="nav__link nav__link--primary">Contact</a>
+                   </li> 
+                </ul>
+            </div>
+        </nav>
+    </section>
+    <main id="movies__main">
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="movies__header">
+                        <h2 class="section__title movies__header--title">
+                            All <span class="blue">Movies</span>
+                        </h2>
+                        <div class="search__wrapper">
+                            <label for="search">Search movies:</label>
+                            <input type="search" id="search">
+                            <i class="fa-solid fa-magnifying-glass" ></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="movie-cards">
+            <div class="movie-grid">
+                <div class="card">
+                    <img class="movie__img" src=${movie.Poster}>
+                    <a class="card__link" href=#></a>
+                    <p><b>Year:</b> ${movie.Year}</p>
+                </div>
+            </div>
+       
+        </section>
+    </main>
+</body>
+</html>
