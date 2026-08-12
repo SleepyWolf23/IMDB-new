@@ -41,6 +41,12 @@
                             <i class="fa-solid fa-magnifying-glass" ></i>
                         </div>
                     </div>
+                    <select id="filter" onchange="filterMovies(event)">
+                        <option value="" disabled selected>Sort</option>
+                        <option value="A_To_Z">Alphabetical</option>
+                        <option value="Z_To_A">Reverse Alphabetical</option>
+                        <option value="Year_Ascending">Year</option>
+                    </select>
                 </div>
             </div>
         </section>
