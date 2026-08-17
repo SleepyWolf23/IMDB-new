@@ -31,15 +31,15 @@ async function main(searchTerm = "lord of the rings") {
 function filterMovies(event) {
   const filter = event.target.value;
 
-  if (filter === "A_TO_Z") {
+  if (filter === "A_To_Z") {
     moviesData.Search.sort((a, b) =>
       a.Title.localeCompare(b.Title)
     );
-  } else if (filter === "Z_TO_A") {
+  } else if (filter === "Z_To_A") {
     moviesData.Search.sort((a, b) =>
       b.Title.localeCompare(a.Title)
     );
-  } else if (filter === "Year Ascending") {
+  } else if (filter === "Year_Ascending") {
     moviesData.Search.sort((a, b) =>
       parseInt(a.Year) - parseInt(b.Year)
     );
