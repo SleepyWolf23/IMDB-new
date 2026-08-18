@@ -30,6 +30,8 @@ a {
     flex: 1;
 }
 
+
+
 .blue {
     color: #001aff
 }
@@ -47,6 +49,7 @@ a {
 
 .section__title {
     padding-left: 20px;
+    padding-bottom: 10px;
 }
 
 #movies__body {
@@ -198,6 +201,22 @@ main {
 footer {
   width: 100%;
 }
+
+#filter {
+    margin: 24px;
+}
+
+
+
+
+@media (max-width: 600px) {
+    .nav__link.second {
+        display: none;
+    }
+}
+
+
+
 
  
 
